@@ -522,3 +522,24 @@ body.dark-mode .section-title p {
     margin-right: 12px;
     line-height: 1;
 }
+
+/** Timeline List Styling **/
+.timeline-item ul {
+    list-style: none !important;
+    padding-left: 0 !important;
+}
+.timeline-item ul li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 8px;
+    color: #b0b0b0;
+}
+.timeline-item ul li::before {
+    content: '•';
+    color: #ff4b2b;
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 20px;
+    line-height: 1.2;
+}
